@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{A1C31708-2742-4D5B-959A-09CE9453C6B0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryService.Domain", "src\InventoryService.Domain\InventoryService.Domain.csproj", "{477FB215-AB32-44A2-8EEF-F757430C09C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryService.Application", "src\InventoryService.Application\InventoryService.Application.csproj", "{5D442706-624E-4669-9233-A34FC04F0A4A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryService.Infrastructure", "src\InventoryService.Infrastructure\InventoryService.Infrastructure.csproj", "{CB12ACAF-E86F-473E-BA52-DCAD7E160A7A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryService.Presentation", "src\InventoryService.Presentation\InventoryService.Presentation.csproj", "{30BE5175-106B-4B68-9184-5FC5D79BFD62}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryService.Tests", "tests\InventoryService.Tests.csproj", "{630BB089-ADCE-4E27-8294-32B895E8B16E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{477FB215-AB32-44A2-8EEF-F757430C09C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{477FB215-AB32-44A2-8EEF-F757430C09C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{477FB215-AB32-44A2-8EEF-F757430C09C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{477FB215-AB32-44A2-8EEF-F757430C09C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D442706-624E-4669-9233-A34FC04F0A4A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D442706-624E-4669-9233-A34FC04F0A4A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D442706-624E-4669-9233-A34FC04F0A4A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D442706-624E-4669-9233-A34FC04F0A4A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CB12ACAF-E86F-473E-BA52-DCAD7E160A7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CB12ACAF-E86F-473E-BA52-DCAD7E160A7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CB12ACAF-E86F-473E-BA52-DCAD7E160A7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CB12ACAF-E86F-473E-BA52-DCAD7E160A7A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30BE5175-106B-4B68-9184-5FC5D79BFD62}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30BE5175-106B-4B68-9184-5FC5D79BFD62}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30BE5175-106B-4B68-9184-5FC5D79BFD62}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30BE5175-106B-4B68-9184-5FC5D79BFD62}.Release|Any CPU.Build.0 = Release|Any CPU
+		{630BB089-ADCE-4E27-8294-32B895E8B16E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{630BB089-ADCE-4E27-8294-32B895E8B16E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{630BB089-ADCE-4E27-8294-32B895E8B16E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{630BB089-ADCE-4E27-8294-32B895E8B16E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{477FB215-AB32-44A2-8EEF-F757430C09C8} = {A1C31708-2742-4D5B-959A-09CE9453C6B0}
+		{5D442706-624E-4669-9233-A34FC04F0A4A} = {A1C31708-2742-4D5B-959A-09CE9453C6B0}
+		{CB12ACAF-E86F-473E-BA52-DCAD7E160A7A} = {A1C31708-2742-4D5B-959A-09CE9453C6B0}
+		{30BE5175-106B-4B68-9184-5FC5D79BFD62} = {A1C31708-2742-4D5B-959A-09CE9453C6B0}
+	EndGlobalSection
+EndGlobal

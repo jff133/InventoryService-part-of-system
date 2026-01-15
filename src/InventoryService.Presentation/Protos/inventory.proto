@@ -1,0 +1,114 @@
+syntax = "proto3";
+
+option csharp_namespace = "InventoryService.Presentation.Grpc";
+
+package inventory;
+
+service InventoryGrpcService {
+  rpc GetProduct(GetProductRequest) returns (ProductResponse);
+  rpc GetProductByName(GetProductByNameRequest) returns (ProductResponse);
+  rpc GetAllProducts(GetAllProductsRequest) returns (GetAllProductsResponse);
+  rpc GetProductsByType(GetProductsByTypeRequest) returns (GetAllProductsResponse);
+  rpc CreateProduct(CreateProductRequest) returns (ProductResponse);
+  rpc UpdateProduct(UpdateProductRequest) returns (ProductResponse);
+  rpc DeleteProduct(DeleteProductRequest) returns (DeleteProductResponse);
+  rpc AddStock(AddStockRequest) returns (ProductResponse);
+  rpc DeductStock(DeductStockRequest) returns (DeductStockResponse);
+  rpc CheckAvailability(CheckAvailabilityRequest) returns (CheckAvailabilityResponse);
+  rpc GetLowStockProducts(GetLowStockProductsRequest) returns (GetAllProductsResponse);
+}
+
+enum ProductType {
+  PRODUCT_TYPE_UNSPECIFIED = 0;
+  PRODUCT_TYPE_MOUTHPIECE = 1;
+  PRODUCT_TYPE_TOBACCO = 2;
+  PRODUCT_TYPE_COAL = 3;
+  PRODUCT_TYPE_BEVERAGE = 4;
+}
+
+message Product {
+  string id = 1;
+  string name = 2;
+  ProductType type = 3;
+  string price_per_unit = 4;
+  int32 quantity = 5;
+  int32 min_stock = 6;
+  optional string metadata = 7;
+}
+
+message GetProductRequest {
+  string id = 1;
+}
+
+message GetProductByNameRequest {
+  string name = 1;
+}
+
+message ProductResponse {
+  optional Product product = 1;
+  bool success = 2;
+  optional string error_message = 3;
+}
+
+message GetAllProductsRequest {
+}
+
+message GetAllProductsResponse {
+  repeated Product products = 1;
+}
+
+message GetProductsByTypeRequest {
+  ProductType type = 1;
+}
+
+message CreateProductRequest {
+  string name = 1;
+  ProductType type = 2;
+  string price_per_unit = 3;
+  int32 quantity = 4;
+  int32 min_stock = 5;
+  optional string metadata = 6;
+}
+
+message UpdateProductRequest {
+  string id = 1;
+  optional string price_per_unit = 2;
+  optional int32 min_stock = 3;
+  optional string metadata = 4;
+}
+
+message DeleteProductRequest {
+  string id = 1;
+}
+
+message DeleteProductResponse {
+  bool success = 1;
+}
+
+message AddStockRequest {
+  string id = 1;
+  int32 amount = 2;
+}
+
+message DeductStockRequest {
+  string id = 1;
+  int32 amount = 2;
+}
+
+message DeductStockResponse {
+  bool success = 1;
+  optional string error_message = 2;
+  int32 remaining_quantity = 3;
+}
+
+message CheckAvailabilityRequest {
+  string id = 1;
+  int32 amount = 2;
+}
+
+message CheckAvailabilityResponse {
+  bool available = 1;
+}
+
+message GetLowStockProductsRequest {
+}
